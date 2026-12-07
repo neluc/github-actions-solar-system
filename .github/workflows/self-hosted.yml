@@ -1,4 +1,4 @@
-name: Demo Self-hosted runner
+name: Demo Self-hosted runner 2
 
 on: 
   workflow_dispatch:
