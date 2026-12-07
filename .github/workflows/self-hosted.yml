@@ -14,4 +14,4 @@ jobs:
         - name: Echo content
           run: |
             echo OK
-            sleep 1500s
+            sleep 150s
